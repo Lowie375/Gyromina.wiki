@@ -14,7 +14,7 @@
 ## Upcoming Commands
 
 - z.**help** [command]
-- z.**print** <emoji>
+- z.**print** \<emoji>
 - z.**poll** {args TBD}
 
 ###### <> is required, [] is optional
