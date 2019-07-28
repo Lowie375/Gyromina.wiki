@@ -1,4 +1,4 @@
-## Commands <sup>(as of 0.6.3)</sup>
+## Commands <sup>(as of 0.6.42)</sup>
 
 - z.**info**
 - z.**ping**
@@ -13,6 +13,7 @@
 ***
 ## Upcoming Commands
 
+- z.**convert** \<value> \<unit> \<newUnit>
 - z.**help** [command]
 - z.**print** \<emoji>
 - z.**poll** {args TBD}
